@@ -1,4 +1,4 @@
-const WHATSAPP = "558598237460";
+const WHATSAPP = "5583987574183";
 const products = [
   {id:1,name:"Bolo Piscininha de Limão",category:"especiais",categoryName:"Bolos especiais",description:"Bolo piscininha de limão, refrescante e cremoso.",price:25,image:"assets/produtos/bolo-piscininha-limao.jpg",art:"lemon"},
   {id:2,name:"Bolo Caramelizado de Abacaxi",category:"especiais",categoryName:"Bolos especiais",description:"Bolo caseiro caramelizado de abacaxi.",price:18,image:"assets/produtos/bolo-caramelizado-abacaxi.jpg",art:"pineapple"},
