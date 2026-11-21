@@ -1,0 +1,14 @@
+FOTOS DOS PRODUTOS
+
+Coloque as fotos nesta pasta usando exatamente estes nomes:
+- bolo-piscininha-limao.jpg
+- bolo-caramelizado-abacaxi.jpg
+- bolo-amanteigado.jpg
+- bolo-mesclado.jpg
+
+Os caminhos de cada imagem ficam na propriedade `image` de cada produto
+no arquivo `js/app.js`.
+
+Você pode alterar o nome ou o caminho no `app.js`, desde que o arquivo
+exista no local indicado. Se a imagem não for encontrada, o card mantém
+a ilustração decorativa de fallback.
